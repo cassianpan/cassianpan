@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="32" viewBox="0 0 146 32" fill="none" role="img" aria-label="Usage Monitor">
+  <defs>
+    <linearGradient id="btnBg-monitor-light" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8f9fb" />
+    </linearGradient>
+    <clipPath id="btnClip-monitor-light">
+      <rect x="0.5" y="0.5" width="145" height="31" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .btn-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      fill: #18181b;
+    }
+  </style>
+
+  <g clip-path="url(#btnClip-monitor-light)">
+    <rect x="0" y="0" width="146" height="32" fill="url(#btnBg-monitor-light)" />
+    <line x1="8" y1="1.5" x2="138" y2="1.5" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="145" height="31" rx="8" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+
+  <g stroke="#46464d" stroke-width="1.35" stroke-linecap="round" fill="none">
+      <line x1="13.8" y1="20.4" x2="13.8" y2="16.4" />
+      <line x1="17.6" y1="20.4" x2="17.6" y2="11.6" />
+      <line x1="21.4" y1="20.4" x2="21.4" y2="14.2" />
+    </g>
+
+  <text x="32" y="20" class="btn-label">Usage Monitor</text>
+
+  <!-- Subtle external/action arrow cue -->
+  <path d="M128 19.2L133.2 14M129.2 14h4v4" stroke="#767680" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.8" />
+</svg>

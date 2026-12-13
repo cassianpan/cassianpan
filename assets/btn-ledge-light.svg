@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="32" viewBox="0 0 96 32" fill="none" role="img" aria-label="Ledge">
+  <defs>
+    <linearGradient id="btnBg-ledge-light" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8f9fb" />
+    </linearGradient>
+    <clipPath id="btnClip-ledge-light">
+      <rect x="0.5" y="0.5" width="95" height="31" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .btn-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      fill: #18181b;
+    }
+  </style>
+
+  <g clip-path="url(#btnClip-ledge-light)">
+    <rect x="0" y="0" width="96" height="32" fill="url(#btnBg-ledge-light)" />
+    <line x1="8" y1="1.5" x2="88" y2="1.5" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="95" height="31" rx="8" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+
+  <g stroke="#46464d" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M18.2 10.8L12.6 13.7l5.6 2.9 5.6-2.9-5.6-2.9z" />
+      <path d="M12.6 16.5l5.6 2.9 5.6-2.9" />
+      <path d="M12.6 19.2l5.6 2.9 5.6-2.9" />
+    </g>
+
+  <text x="32" y="20" class="btn-label">Ledge</text>
+
+  <!-- Subtle external/action arrow cue -->
+  <path d="M78 19.2L83.2 14M79.2 14h4v4" stroke="#767680" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.8" />
+</svg>
