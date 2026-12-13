@@ -26,7 +26,7 @@ Currently building [Ledge](https://github.com/cassianpan/ledge) for local knowle
 
 ### Activity
 
-<a href="https://github.com/cassianpan?tab=repositories">
+<a href="https://github.com/cassianpan?tab=repositories" title="View public repositories and contribution activity on GitHub">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />

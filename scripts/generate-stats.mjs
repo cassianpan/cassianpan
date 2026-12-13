@@ -189,27 +189,41 @@ function monthShort(isoDate) {
   );
 }
 
+function niceAxisMax(rawMax) {
+  if (rawMax <= 10) return 10;
+  if (rawMax <= 20) return 20;
+  if (rawMax <= 50) return Math.ceil(rawMax / 10) * 10;
+  if (rawMax <= 100) return Math.ceil(rawMax / 20) * 20;
+  if (rawMax <= 250) return Math.ceil(rawMax / 50) * 50;
+  return Math.ceil(rawMax / 100) * 100;
+}
+
 function renderStatsSvg(mode, stats) {
   const t = THEMES[mode];
   const width = 840;
-  const height = 240;
+  const height = 244;
 
-  // Sunken chart well in left pane: x = 26..478 (width = 452), y = 104..216 (height = 112)
-  // Bars inside well: x = 40..446 (24 bars * 11px + 23 gaps * 6px = 264 + 138 = 402px)
+  // Sunken chart well in left pane: x = 26..478 (width = 452), y = 104..220 (height = 116)
+  // Bars inside well: x = 40..442 (24 bars * 11px + 23 gaps * 6px = 402px)
   const wellX = 26;
   const wellY = 104;
   const wellW = 452;
-  const wellH = 112;
+  const wellH = 116;
 
   const chartX = 40;
-  const chartTopY = 128;
-  const chartBottomY = 190;
+  const chartTopY = 135;
+  const chartBottomY = 194;
   const chartMaxH = chartBottomY - chartTopY; // 62px
   const chartMidY = Math.round(chartTopY + chartMaxH / 2);
   const barWidth = 11;
   const barGap = 6;
   const maxWeekly = Math.max(...stats.recentWeeks.map((w) => w.total), 1);
-  const midWeekly = Math.round(maxWeekly / 2);
+  const axisMax = niceAxisMax(maxWeekly);
+  const axisMid = Math.round(axisMax / 2);
+  const last4wTotal = stats.recentWeeks
+    .slice(-4)
+    .reduce((sum, w) => sum + w.total, 0)
+    .toLocaleString('en-US');
 
   const barsSvg = [];
   const monthLabelsSvg = [];
@@ -221,7 +235,7 @@ function renderStatsSvg(mode, stats) {
     const barH =
       week.total === 0
         ? 3
-        : Math.max(7, Math.round((week.total / maxWeekly) * chartMaxH));
+        : Math.max(6, Math.round((week.total / axisMax) * chartMaxH));
     const y = chartBottomY - barH;
     const fill = t.barLevels[barLevelIndex(week.total, maxWeekly)];
 
@@ -232,7 +246,7 @@ function renderStatsSvg(mode, stats) {
     const m = monthShort(week.firstDay);
     if (m !== lastMonth && idx - lastMonthIdx >= 3) {
       monthLabelsSvg.push(
-        `    <text x="${x}" y="206" class="axis">${escapeXml(m)}</text>`
+        `    <text x="${x}" y="210" class="axis">${escapeXml(m)}</text>`
       );
       lastMonth = m;
       lastMonthIdx = idx;
@@ -246,7 +260,7 @@ function renderStatsSvg(mode, stats) {
   const langRowsSvg = [];
 
   stats.topLangs.forEach((lang, idx) => {
-    const rowY = 148 + idx * 21;
+    const rowY = 152 + idx * 21;
     const fillW = Math.max(4, Math.round(lang.ratio * langTrackW));
     const op = t.langBarOpacity[idx] ?? 0.28;
 
@@ -349,7 +363,7 @@ function renderStatsSvg(mode, stats) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" stroke="${t.border}" stroke-width="1" />
 
   <!-- Hairline divider between left & right panes -->
-  <line x1="504" y1="22" x2="504" y2="218" stroke="${t.borderSubtle}" stroke-width="1" />
+  <line x1="504" y1="22" x2="504" y2="222" stroke="${t.borderSubtle}" stroke-width="1" />
 
   <!-- LEFT PANE -->
   <text x="26" y="36" class="section-title">Contributions</text>
@@ -370,16 +384,18 @@ function renderStatsSvg(mode, stats) {
 
   <!-- Sunken instrument chart well -->
   <rect x="${wellX}" y="${wellY}" width="${wellW}" height="${wellH}" rx="8" fill="${t.sunken}" stroke="${t.borderSubtle}" stroke-width="1" />
-  <text x="40" y="120" class="meta">Weekly cadence (24w)</text>
+  <text x="40" y="119" class="meta">Weekly cadence (24w)</text>
+  <text x="466" y="119" text-anchor="end" class="meta">Last 4w: ${escapeXml(last4wTotal)} · Peak: ${maxWeekly}</text>
 
-  <!-- Subtle instrument horizontal grid lines & scale -->
+  <!-- Clean rounded scale grid lines -->
   <line x1="40" y1="${chartTopY}" x2="442" y2="${chartTopY}" stroke="${t.gridLine}" stroke-width="1" />
-  <text x="466" y="${chartTopY + 3.5}" text-anchor="end" class="axis">${maxWeekly}</text>
+  <text x="466" y="${chartTopY + 3.5}" text-anchor="end" class="axis">${axisMax}</text>
 
   <line x1="40" y1="${chartMidY}" x2="442" y2="${chartMidY}" stroke="${t.gridLine}" stroke-width="1" />
-  <text x="466" y="${chartMidY + 3.5}" text-anchor="end" class="axis">${midWeekly}</text>
+  <text x="466" y="${chartMidY + 3.5}" text-anchor="end" class="axis">${axisMid}</text>
 
   <line x1="40" y1="${chartBottomY}" x2="442" y2="${chartBottomY}" stroke="${t.borderSubtle}" stroke-width="1" />
+  <text x="466" y="${chartBottomY + 3.5}" text-anchor="end" class="axis">0</text>
 
   <!-- 24-week bars -->
   <g>
