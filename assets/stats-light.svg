@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" fill="none" role="img" aria-label="GitHub activity for cassianpan: 1,449 contributions in the last 12 months">
+  <defs>
+    <linearGradient id="statsSurface-light" x1="0" y1="0" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8f9fb" />
+    </linearGradient>
+    <clipPath id="statsClip-light">
+      <rect x="0.5" y="0.5" width="839" height="239" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .section-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 550;
+      fill: #46464d;
+    }
+    .meta {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      fill: #767680;
+    }
+    .hero-num {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 650;
+      letter-spacing: -0.028em;
+      font-variant-numeric: tabular-nums;
+      fill: #18181b;
+    }
+    .right-num {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 620;
+      letter-spacing: -0.024em;
+      font-variant-numeric: tabular-nums;
+      fill: #18181b;
+    }
+    .stat-num {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      font-variant-numeric: tabular-nums;
+      fill: #18181b;
+    }
+    .stat-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      fill: #767680;
+    }
+    .axis {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 10px;
+      fill: #767680;
+    }
+    .lang-name {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 450;
+      fill: #46464d;
+    }
+    .lang-pct {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+      fill: #767680;
+    }
+  </style>
+
+  <!-- Subtle satin container with quiet top sheen -->
+  <g clip-path="url(#statsClip-light)">
+    <rect x="0" y="0" width="840" height="240" fill="url(#statsSurface-light)" />
+    <line x1="12" y1="1.5" x2="828" y2="1.5" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="239" rx="12" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+
+  <!-- Hairline divider between left & right panes -->
+  <line x1="504" y1="22" x2="504" y2="218" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+
+  <!-- LEFT PANE -->
+  <text x="26" y="36" class="section-title">Contributions</text>
+  <text x="478" y="36" text-anchor="end" class="meta">Last 12 months · Updated Dec 13, 2026</text>
+
+  <text x="26" y="79" class="hero-num">1,449</text>
+
+  <line x1="168" y1="53" x2="168" y2="83" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+
+  <text x="188" y="67" class="stat-num">10d</text>
+  <text x="188" y="83" class="stat-label">Current streak</text>
+
+  <text x="290" y="67" class="stat-num">11d</text>
+  <text x="290" y="83" class="stat-label">Best streak</text>
+
+  <text x="388" y="67" class="stat-num">73</text>
+  <text x="388" y="83" class="stat-label">Active days</text>
+
+  <!-- Sunken instrument chart well -->
+  <rect x="26" y="104" width="452" height="112" rx="8" fill="#f2f3f6" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+  <text x="40" y="120" class="meta">Weekly cadence (24w)</text>
+
+  <!-- Subtle instrument horizontal grid lines & scale -->
+  <line x1="40" y1="128" x2="442" y2="128" stroke="rgba(15, 23, 42, 0.055)" stroke-width="1" />
+  <text x="466" y="131.5" text-anchor="end" class="axis">192</text>
+
+  <line x1="40" y1="159" x2="442" y2="159" stroke="rgba(15, 23, 42, 0.055)" stroke-width="1" />
+  <text x="466" y="162.5" text-anchor="end" class="axis">96</text>
+
+  <line x1="40" y1="190" x2="442" y2="190" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+
+  <!-- 24-week bars -->
+  <g>
+    <rect x="40" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-07-05 · 0 contributions</title></rect>
+    <rect x="57" y="183" width="11" height="7" rx="2.2" fill="rgba(54, 104, 212, 0.28)"><title>2026-07-12 · 1 contributions</title></rect>
+    <rect x="74" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-07-19 · 0 contributions</title></rect>
+    <rect x="91" y="183" width="11" height="7" rx="2.2" fill="rgba(54, 104, 212, 0.28)"><title>2026-07-26 · 5 contributions</title></rect>
+    <rect x="108" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-08-02 · 0 contributions</title></rect>
+    <rect x="125" y="183" width="11" height="7" rx="2.2" fill="rgba(54, 104, 212, 0.28)"><title>2026-08-09 · 1 contributions</title></rect>
+    <rect x="142" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-08-16 · 0 contributions</title></rect>
+    <rect x="159" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-08-23 · 0 contributions</title></rect>
+    <rect x="176" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-08-30 · 0 contributions</title></rect>
+    <rect x="193" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-09-06 · 0 contributions</title></rect>
+    <rect x="210" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-09-13 · 0 contributions</title></rect>
+    <rect x="227" y="183" width="11" height="7" rx="2.2" fill="rgba(54, 104, 212, 0.28)"><title>2026-09-20 · 1 contributions</title></rect>
+    <rect x="244" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-09-27 · 0 contributions</title></rect>
+    <rect x="261" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-10-04 · 0 contributions</title></rect>
+    <rect x="278" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-10-11 · 0 contributions</title></rect>
+    <rect x="295" y="187" width="11" height="3" rx="2.2" fill="rgba(15, 23, 42, 0.075)"><title>2026-10-18 · 0 contributions</title></rect>
+    <rect x="312" y="173" width="11" height="17" rx="2.2" fill="rgba(54, 104, 212, 0.52)"><title>2026-10-25 · 54 contributions</title></rect>
+    <rect x="329" y="132" width="11" height="58" rx="2.2" fill="#3668d4"><title>2026-11-01 · 180 contributions</title></rect>
+    <rect x="346" y="140" width="11" height="50" rx="2.2" fill="#3668d4"><title>2026-11-08 · 154 contributions</title></rect>
+    <rect x="363" y="164" width="11" height="26" rx="2.2" fill="rgba(54, 104, 212, 0.52)"><title>2026-11-15 · 81 contributions</title></rect>
+    <rect x="380" y="140" width="11" height="50" rx="2.2" fill="#3668d4"><title>2026-11-22 · 156 contributions</title></rect>
+    <rect x="397" y="157" width="11" height="33" rx="2.2" fill="rgba(54, 104, 212, 0.76)"><title>2026-11-29 · 103 contributions</title></rect>
+    <rect x="414" y="128" width="11" height="62" rx="2.2" fill="#3668d4"><title>2026-12-06 · 192 contributions</title></rect>
+    <rect x="431" y="183" width="11" height="7" rx="2.2" fill="rgba(54, 104, 212, 0.28)"><title>2026-12-13 · 18 contributions</title></rect>
+  </g>
+
+  <!-- Month ticks -->
+  <g>
+    <text x="40" y="206" class="axis">Jul</text>
+    <text x="108" y="206" class="axis">Aug</text>
+    <text x="193" y="206" class="axis">Sep</text>
+    <text x="261" y="206" class="axis">Oct</text>
+    <text x="329" y="206" class="axis">Nov</text>
+    <text x="414" y="206" class="axis">Dec</text>
+  </g>
+
+  <!-- RIGHT PANE -->
+  <text x="528" y="36" class="section-title">Public repos</text>
+
+  <!-- Balanced primary stat pair -->
+  <text x="528" y="72" class="right-num">25</text>
+  <text x="528" y="88" class="stat-label">Stars earned</text>
+
+  <line x1="658" y1="53" x2="658" y2="88" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+
+  <text x="678" y="72" class="right-num">9</text>
+  <text x="678" y="88" class="stat-label">Original repos</text>
+
+  <line x1="528" y1="104" x2="814" y2="104" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
+
+  <text x="528" y="124" class="section-title">Top languages</text>
+  <text x="814" y="124" text-anchor="end" class="meta">By bytes</text>
+
+  <!-- Satin single-hue horizontal language bars -->
+  <g>
+    <text x="528" y="148" class="lang-name">TypeScript</text>
+    <rect x="610" y="141.5" width="152" height="6" rx="3" fill="rgba(15, 23, 42, 0.065)" />
+    <rect x="610" y="141.5" width="79" height="6" rx="3" fill="#3668d4" fill-opacity="1" />
+    <text x="814" y="148" text-anchor="end" class="lang-pct">52.3%</text>
+    <text x="528" y="169" class="lang-name">Swift</text>
+    <rect x="610" y="162.5" width="152" height="6" rx="3" fill="rgba(15, 23, 42, 0.065)" />
+    <rect x="610" y="162.5" width="61" height="6" rx="3" fill="#3668d4" fill-opacity="0.72" />
+    <text x="814" y="169" text-anchor="end" class="lang-pct">40.4%</text>
+    <text x="528" y="190" class="lang-name">CSS</text>
+    <rect x="610" y="183.5" width="152" height="6" rx="3" fill="rgba(15, 23, 42, 0.065)" />
+    <rect x="610" y="183.5" width="7" height="6" rx="3" fill="#3668d4" fill-opacity="0.46" />
+    <text x="814" y="190" text-anchor="end" class="lang-pct">4.8%</text>
+    <text x="528" y="211" class="lang-name">Other</text>
+    <rect x="610" y="204.5" width="152" height="6" rx="3" fill="rgba(15, 23, 42, 0.065)" />
+    <rect x="610" y="204.5" width="4" height="6" rx="3" fill="#3668d4" fill-opacity="0.28" />
+    <text x="814" y="211" text-anchor="end" class="lang-pct">2.5%</text>
+  </g>
+</svg>
