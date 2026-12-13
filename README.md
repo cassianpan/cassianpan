@@ -5,6 +5,7 @@
 </picture>
 
 <br />
+<br />
 
 Full-stack engineer working on local-first software, AI developer tools, and web systems.
 
