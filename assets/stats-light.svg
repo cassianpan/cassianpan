@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" fill="none" role="img" aria-label="GitHub activity for cassianpan: 1,648 contributions in the last 12 months">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" fill="none" role="img" aria-label="GitHub activity for cassianpan: 1,657 contributions in the last 12 months">
   <defs>
     <linearGradient id="statsSurface-light" x1="0" y1="0" x2="0" y2="244" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff" />
@@ -83,25 +83,25 @@
 
   <!-- LEFT PANE -->
   <text x="26" y="36" class="section-title">Contributions</text>
-  <text x="478" y="36" text-anchor="end" class="meta">Last 12 months · Updated Dec 23, 2026</text>
+  <text x="478" y="36" text-anchor="end" class="meta">Last 12 months · Updated Dec 24, 2026</text>
 
-  <text x="26" y="79" class="hero-num">1,648</text>
+  <text x="26" y="79" class="hero-num">1,657</text>
 
   <line x1="168" y1="53" x2="168" y2="83" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
 
-  <text x="188" y="67" class="stat-num">2d</text>
+  <text x="188" y="67" class="stat-num">3d</text>
   <text x="188" y="83" class="stat-label">Current streak</text>
 
   <text x="290" y="67" class="stat-num">16d</text>
   <text x="290" y="83" class="stat-label">Best streak</text>
 
-  <text x="388" y="67" class="stat-num">81</text>
+  <text x="388" y="67" class="stat-num">82</text>
   <text x="388" y="83" class="stat-label">Active days</text>
 
   <!-- Sunken instrument chart well -->
   <rect x="26" y="104" width="452" height="116" rx="8" fill="#f2f3f6" stroke="rgba(15, 23, 42, 0.065)" stroke-width="1" />
   <text x="40" y="119" class="meta">Weekly cadence (24w)</text>
-  <text x="466" y="119" text-anchor="end" class="meta">Last 4w: 512 · Peak: 192</text>
+  <text x="466" y="119" text-anchor="end" class="meta">Last 4w: 521 · Peak: 192</text>
 
   <!-- Clean rounded scale grid lines -->
   <line x1="40" y1="135" x2="442" y2="135" stroke="rgba(15, 23, 42, 0.055)" stroke-width="1" />
@@ -138,7 +138,7 @@
     <rect x="380" y="164" width="11" height="30" rx="2.2" fill="rgba(54, 104, 212, 0.76)"><title>2026-11-29 · 103 contributions</title></rect>
     <rect x="397" y="137" width="11" height="57" rx="2.2" fill="#3668d4"><title>2026-12-06 · 192 contributions</title></rect>
     <rect x="414" y="148" width="11" height="46" rx="2.2" fill="#3668d4"><title>2026-12-13 · 157 contributions</title></rect>
-    <rect x="431" y="176" width="11" height="18" rx="2.2" fill="rgba(54, 104, 212, 0.52)"><title>2026-12-20 · 60 contributions</title></rect>
+    <rect x="431" y="174" width="11" height="20" rx="2.2" fill="rgba(54, 104, 212, 0.52)"><title>2026-12-20 · 69 contributions</title></rect>
   </g>
 
   <!-- Month ticks -->
